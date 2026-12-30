@@ -3,13 +3,13 @@ import { BookMarked, CheckCircle2, Cpu, FileCode2, GitBranch, Terminal, Wrench }
 import SectionHeader from './SectionHeader';
 import { SKILLS } from '../data/portfolioData';
 
-const MATH_SYMBOL_GLYPHS = ['dy/dx', '[A]', 'ℝ', 'ℒ', '∫', 'ℂ'];
+const MATH_SYMBOL_GLYPHS = ['dy/dx', '[A]', '⊕', 'ℝ', 'ℂ', 'Δx', 'ℒ', '∫'];
 
 export default function Skills() {
   return (
     <section
       id="skills"
-      className="py-20 sm:py-28 bg-surface border-y border-hairline relative overflow-hidden"
+      className="py-20 sm:py-28 bg-pure relative overflow-hidden"
     >
       <div
         className="hidden lg:block absolute left-0 bottom-10 w-64 h-64 bg-math-dots opacity-40 pointer-events-none"
@@ -18,7 +18,7 @@ export default function Skills() {
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeader
-          sectionNum="03"
+          sectionNum="04"
           eyebrow="Domain Knowledge"
           title="Skills &amp; Competencies"
           subtitle="Mathematical coursework, theoretical research methods, technical tools, and professional competencies."
@@ -31,7 +31,7 @@ export default function Skills() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.45 }}
-            className="academic-plate lg:col-span-7 bg-pure border border-hairline rounded-3xl p-6 sm:p-8 shadow-card flex flex-col justify-between"
+            className="academic-plate lg:col-span-7 bg-surface border border-hairline rounded-3xl p-6 sm:p-8 shadow-card flex flex-col justify-between"
           >
             <div>
               <div className="flex items-center justify-between gap-3 mb-6">

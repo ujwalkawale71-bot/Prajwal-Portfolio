@@ -9,22 +9,22 @@ export const PROFILE = {
   email: 'prajwalkawale020@gmail.com',
   phone: '+91-9172257609',
   phoneHref: 'tel:+919172257609',
-  location: 'Nagpur, Maharashtra, India – 441108',
-  resumeFile: '/Prajwal_Arun_Kawale_Resume.pdf',
+  location: 'At. Post Bela, Tah. Umred, Dist. Nagpur, Maharashtra, India - 441108',
+  resumeFile: '/Prajwal_Arun_Kawale_Resume_2026.pdf',
   linkedinUrl:
     'https://www.linkedin.com/in/prajwal-kawale-491aa4300?utm_source=share_via&utm_content=profile&utm_medium=member_android',
 };
 
 export const ABOUT = {
   bioParagraphs: [
-    'My foundation in quantitative reasoning began during my B.Sc. in Mathematics at Bajaj College of Science, Wardha (R.T.M. Nagpur University, 2020–2023). Qualifying national postgraduate entrance examinations—IIT-JAM 2024 and CUET-PG 2024—enabled me to pursue my M.Sc. in Mathematics at NIT Silchar.',
+    'My foundation in quantitative reasoning began during my B.Sc. in Mathematics at Bajaj College of Science, Wardha (R.T.M. Nagpur University, 2020–2023). Qualifying national postgraduate entrance examinations—IIT-JAM 2024 and CUET-PG 2024—enabled me to pursue my M.Sc. in Mathematics at NIT Silchar. I have qualified MH-SET 2026 in Mathematical Sciences.',
     'Across my postgraduate studies, I focused on differential equations, linear algebra, real and complex analysis, and classical mechanics. When approaching an unfamiliar problem, I translate physical assumptions into clear mathematical equations, check boundary constraints systematically, and document derivations cleanly in LaTeX.',
     'As a recent postgraduate entering the professional and academic landscape, I am eager to contribute to entry-level analytical roles, research assistantships, or doctoral pathways where disciplined thinking, continuous learning, and mathematical clarity create reliable outcomes.',
   ],
   highlights: [
     'M.Sc. Mathematics, NIT Silchar (2024–2026, CGPA: 7.00)',
     'B.Sc. Mathematics, Bajaj College of Science, Wardha (2020–2023)',
-    'Qualified IIT-JAM 2024 & CUET-PG 2024',
+    'Qualified MH-SET 2026 (Mathematical Sciences), IIT-JAM 2024 & CUET-PG 2024',
     'M.Sc. dissertation authored and presented in LaTeX',
   ],
   whatDrivesMe:
@@ -35,7 +35,7 @@ export const EDUCATION = [
   {
     degree: 'Master of Science (M.Sc.) in Mathematics',
     shortDegree: 'M.Sc. Mathematics',
-    institution: 'National Institute of Technology, Silchar',
+    institution: 'National Institute of Technology (NIT) Silchar',
     period: '2024–2026',
     scoreLabel: 'CGPA',
     scoreValue: '7.00',
@@ -152,10 +152,12 @@ export const SKILLS = {
   mathematics: [
     { name: 'Differential Equations', focus: 'Ordinary & partial differential equations and boundary value problems' },
     { name: 'Linear Algebra', focus: 'Vector spaces, linear transformations, and matrix theory' },
+    { name: 'Abstract Algebra', focus: 'Groups, rings, and fields' },
     { name: 'Real Analysis', focus: 'Sequences, series, continuity, and convergence' },
+    { name: 'Complex Analysis', focus: 'Analytic functions, contour integration, and residues' },
+    { name: 'Numerical Analysis', focus: 'Numerical methods, approximation, and error analysis' },
     { name: 'Classical Mechanics', focus: 'Particle dynamics and variational formulations' },
     { name: 'Advanced Calculus', focus: 'Multivariable calculus and integral techniques' },
-    { name: 'Complex Analysis', focus: 'Analytic functions, contour integration, and residues' },
   ],
   research: [
     'Mathematical Modelling',
@@ -182,16 +184,34 @@ export const SKILLS = {
 
 export const ACHIEVEMENTS = [
   {
-    title: 'IIT-JAM 2024',
-    status: 'Completed Qualification',
+    title: 'MH-SET 2026',
+    status: 'Qualified',
+    fullName: 'Maharashtra State Eligibility Test for Assistant Professor',
+    subject: 'Mathematical Sciences',
+    conductedBy: 'Savitribai Phule Pune University',
     description:
-      'Qualified the Joint Admission Test for Masters (IIT-JAM) in Mathematics in 2024, a national-level postgraduate entrance examination in India.',
+      'Qualified MH-SET 2026 (Maharashtra State Eligibility Test for Assistant Professor) in Mathematical Sciences, conducted by Savitribai Phule Pune University.',
+    featured: true,
+  },
+  {
+    title: 'IIT-JAM 2024',
+    status: 'Qualified',
+    fullName: 'Joint Admission Test for Masters',
+    subject: 'Mathematics',
+    conductedBy: null,
+    description:
+      'Qualified the Joint Admission Test for Masters (IIT-JAM) in 2024 for postgraduate studies in Mathematics.',
+    featured: false,
   },
   {
     title: 'CUET-PG 2024',
-    status: 'Completed Qualification',
+    status: 'Qualified',
+    fullName: 'Common University Entrance Test (Postgraduate)',
+    subject: 'Mathematics',
+    conductedBy: null,
     description:
       'Qualified the Common University Entrance Test for Postgraduate Programmes (CUET-PG) in 2024 for postgraduate studies in Mathematics.',
+    featured: false,
   },
 ];
 

@@ -88,6 +88,17 @@
   background: #4169e1;
 }
 
+p.leading-relaxed,
+.leading-relaxed > p,
+.mobile-justify {
+  text-align: justify;
+  text-justify: inter-word;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+  text-align-last: left;
+  overflow-wrap: break-word;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

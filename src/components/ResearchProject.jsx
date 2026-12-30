@@ -29,10 +29,10 @@ export default function ResearchProject({ onNavigate }) {
   const [activeCode, setActiveCode] = useState('A');
 
   return (
-    <section id="research" className="py-20 sm:py-28 bg-pure">
+    <section id="research" className="py-20 sm:py-28 bg-surface border-y border-hairline">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeader
-          sectionNum="04"
+          sectionNum="05"
           eyebrow="Featured Research Case Study"
           title="M.Sc. Research Project"
           subtitle="A theoretical investigation conducted at the National Institute of Technology Silchar exploring surface-wave mechanics in complex layered media."
@@ -44,7 +44,7 @@ export default function ResearchProject({ onNavigate }) {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.15 }}
           transition={{ duration: 0.55 }}
-          className="bg-surface/75 border border-hairline rounded-3xl p-7 sm:p-10 shadow-soft mb-10"
+          className="bg-pure border border-hairline rounded-3xl p-7 sm:p-10 shadow-soft mb-10"
         >
           <div className="flex flex-wrap items-center gap-3 mb-5">
             <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-royal text-pure text-xs font-semibold tracking-wide">

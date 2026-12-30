@@ -74,7 +74,7 @@ export default function Hero() {
 
               <a
                 href={PROFILE.resumeFile}
-                download="Prajwal_Arun_Kawale_Resume.pdf"
+                download="Prajwal_Arun_Kawale_Resume_2026.pdf"
                 className="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl bg-pure text-navy border border-hairline text-sm sm:text-base font-semibold shadow-card hover:border-royal/40 hover:bg-surface transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-royal focus-visible:ring-offset-2"
               >
                 <Download className="w-4 h-4 text-royal" aria-hidden="true" />
@@ -95,6 +95,10 @@ export default function Hero() {
               <span className="inline-flex items-center gap-2">
                 <span className="w-2 h-2 rounded-full bg-royal" aria-hidden="true" />
                 NIT Silchar (2024–2026)
+              </span>
+              <span className="inline-flex items-center gap-2">
+                <span className="w-2 h-2 rounded-full bg-royal" aria-hidden="true" />
+                MH-SET 2026 Qualified
               </span>
               <span className="inline-flex items-center gap-2">
                 <span className="w-2 h-2 rounded-full bg-skyaccent" aria-hidden="true" />

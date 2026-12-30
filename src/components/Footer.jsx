@@ -49,14 +49,14 @@ export default function Footer({ onNavigate }) {
             <a href="#education" onClick={(e) => handleQuickLink(e, '#education')} className="hover:text-royal transition-colors">
               Education
             </a>
+            <a href="#qualifications" onClick={(e) => handleQuickLink(e, '#qualifications')} className="hover:text-royal transition-colors">
+              Qualifications
+            </a>
             <a href="#skills" onClick={(e) => handleQuickLink(e, '#skills')} className="hover:text-royal transition-colors">
               Skills
             </a>
             <a href="#research" onClick={(e) => handleQuickLink(e, '#research')} className="hover:text-royal transition-colors">
               Research
-            </a>
-            <a href="#achievement" onClick={(e) => handleQuickLink(e, '#achievement')} className="hover:text-royal transition-colors">
-              Achievement
             </a>
             <a href="#contact" onClick={(e) => handleQuickLink(e, '#contact')} className="hover:text-royal transition-colors">
               Contact

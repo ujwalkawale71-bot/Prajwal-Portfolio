@@ -223,7 +223,7 @@ export default function Contact() {
               {/* Download Resume CTA */}
               <a
                 href={PROFILE.resumeFile}
-                download="Prajwal_Arun_Kawale_Resume.pdf"
+                download="Prajwal_Arun_Kawale_Resume_2026.pdf"
                 className="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-navy text-pure text-sm font-semibold hover:bg-royal transition-colors shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-royal focus-visible:ring-offset-2"
               >
                 <Download className="w-4 h-4" aria-hidden="true" />
@@ -241,7 +241,7 @@ export default function Contact() {
             className="lg:col-span-7 bg-pure border border-hairline rounded-3xl p-6 sm:p-9 shadow-card"
           >
             <h3 className="font-display font-bold text-xl text-navy">Send a Direct Message</h3>
-            <p className="mt-1.5 text-sm text-navy/65">
+            <p className="mt-1.5 text-sm text-navy/65 leading-relaxed">
               Recruiters, professors, and collaborators are welcome to reach out regarding
               entry-level opportunities, research discussions, or academic inquiries.
             </p>

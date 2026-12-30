@@ -87,9 +87,9 @@ export default function App() {
           <Hero />
           <About />
           <Education />
+          <Achievements />
           <Skills />
           <ResearchProject onNavigate={navigate} />
-          <Achievements />
           <Interests />
           <CareerObjective />
           <Contact />
